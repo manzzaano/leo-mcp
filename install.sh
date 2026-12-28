@@ -1,6 +1,6 @@
 #!/bin/sh
 # leo-mcp installer (macOS/Linux). Install, update or reinstall: always the same command.
-#   curl -fsSL https://raw.githubusercontent.com/manzzaano/leo-code/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/manzzaano/leo-mcp/main/install.sh | sh
 # Installs uv if missing, then leo-mcp as a uv tool, and registers it in Claude Code
 # (leo-mcp init --user) when the `claude` command exists. Run it again to update: it calls
 # `leo-mcp update`, which updates in place and works with Claude sessions open.

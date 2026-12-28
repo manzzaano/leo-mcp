@@ -38,10 +38,10 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/manzzaano/leo-code"
-Documentation = "https://github.com/manzzaano/leo-code#readme"
-Repository = "https://github.com/manzzaano/leo-code.git"
-Issues = "https://github.com/manzzaano/leo-code/issues"
+Homepage = "https://github.com/manzzaano/leo-mcp"
+Documentation = "https://github.com/manzzaano/leo-mcp#readme"
+Repository = "https://github.com/manzzaano/leo-mcp.git"
+Issues = "https://github.com/manzzaano/leo-mcp/issues"
 
 [project.optional-dependencies]
 # Recall semántico (torch incluido, ~2 GB): opcional, el grafo no lo necesita.
