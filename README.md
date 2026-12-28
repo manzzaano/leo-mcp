@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/manzzaano/leo-code/main/docs/assets/banner.png" alt="leo-mcp tells your coding agent what an edit could break. Example: extract_from_file has four callers, each with file and line, and one of them has no test." width="100%">
+<img src="https://raw.githubusercontent.com/manzzaano/leo-mcp/main/docs/assets/banner.png" alt="leo-mcp tells your coding agent what an edit could break. Example: extract_from_file has four callers, each with file and line, and one of them has no test." width="100%">
 
 # leo-mcp
 
@@ -9,9 +9,9 @@
 
 [![PyPI](https://img.shields.io/pypi/v/leo-mcp?label=PyPI&color=7c3aed)](https://pypi.org/project/leo-mcp/)
 [![npm](https://img.shields.io/npm/v/leo-mcp?label=npm&color=7c3aed)](https://www.npmjs.com/package/leo-mcp)
-[![Python 3.11 to 3.14](https://img.shields.io/badge/python-3.11%20to%203.14-7c3aed)](https://github.com/manzzaano/leo-code/blob/main/pyproject.toml)
-[![Tests](https://github.com/manzzaano/leo-code/actions/workflows/test.yml/badge.svg)](https://github.com/manzzaano/leo-code/actions/workflows/test.yml)
-[![Audit](https://github.com/manzzaano/leo-code/actions/workflows/audit.yml/badge.svg)](https://github.com/manzzaano/leo-code/actions/workflows/audit.yml)
+[![Python 3.11 to 3.14](https://img.shields.io/badge/python-3.11%20to%203.14-7c3aed)](https://github.com/manzzaano/leo-mcp/blob/main/pyproject.toml)
+[![Tests](https://github.com/manzzaano/leo-mcp/actions/workflows/test.yml/badge.svg)](https://github.com/manzzaano/leo-mcp/actions/workflows/test.yml)
+[![Audit](https://github.com/manzzaano/leo-mcp/actions/workflows/audit.yml/badge.svg)](https://github.com/manzzaano/leo-mcp/actions/workflows/audit.yml)
 
 No LLM, no API key: it parses your repo on your machine. Works with Claude Code, Cursor, Codex and opencode.
 
@@ -23,7 +23,7 @@ No LLM, no API key: it parses your repo on your machine. Works with Claude Code,
 </tr>
 </table>
 
-[Quickstart](https://github.com/manzzaano/leo-code#quickstart) · [What it answers](https://github.com/manzzaano/leo-code#what-your-agent-gets) · [How accurate it is](https://github.com/manzzaano/leo-code#how-accurate-it-is) · [Limits](https://github.com/manzzaano/leo-code#languages-and-what-it-doesnt-do) · [Español](https://github.com/manzzaano/leo-code#en-español)
+[Quickstart](https://github.com/manzzaano/leo-mcp#quickstart) · [What it answers](https://github.com/manzzaano/leo-mcp#what-your-agent-gets) · [How accurate it is](https://github.com/manzzaano/leo-mcp#how-accurate-it-is) · [Limits](https://github.com/manzzaano/leo-mcp#languages-and-what-it-doesnt-do) · [Español](https://github.com/manzzaano/leo-mcp#en-español)
 
 </div>
 
@@ -58,12 +58,12 @@ Or in one line, which installs uv if needed and runs `leo-mcp init --user` when 
 
 ```bash
 # macOS / Linux
-curl -fsSL https://raw.githubusercontent.com/manzzaano/leo-code/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/manzzaano/leo-mcp/main/install.sh | sh
 # Windows
-powershell -ExecutionPolicy ByPass -c "irm https://raw.githubusercontent.com/manzzaano/leo-code/main/install.ps1 | iex"
+powershell -ExecutionPolicy ByPass -c "irm https://raw.githubusercontent.com/manzzaano/leo-mcp/main/install.ps1 | iex"
 ```
 
-leo-mcp is in beta. Later on, `leo-mcp update` is all you need ([details](https://github.com/manzzaano/leo-code#updating)).
+leo-mcp is in beta. Later on, `leo-mcp update` is all you need ([details](https://github.com/manzzaano/leo-mcp#updating)).
 
 ## What your agent gets
 
@@ -285,14 +285,14 @@ npm/                    # npm launcher: runs the Python package via uv
 ## Development
 
 ```bash
-git clone https://github.com/manzzaano/leo-code.git && cd leo-code
+git clone https://github.com/manzzaano/leo-mcp.git && cd leo-mcp
 pip install -e ".[dev]"
 pytest -q                               # includes an end-to-end test of the stdio server
 node --test npm/bin/leo-mcp.test.js     # npm launcher
 python benchmark/mcp_client_bench.py    # real MCP client, token-reduction gate
 ```
 
-Bugs and questions: [issues](https://github.com/manzzaano/leo-code/issues). License: [MIT](https://github.com/manzzaano/leo-code/blob/main/LICENSE).
+Bugs and questions: [issues](https://github.com/manzzaano/leo-mcp/issues). License: [MIT](https://github.com/manzzaano/leo-mcp/blob/main/LICENSE).
 
 ---
 
